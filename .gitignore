@@ -1,0 +1,6 @@
+.venv
+
+__pycache__
+*.pyc
+
+**/time30_config.json
